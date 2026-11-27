@@ -1,6 +1,8 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Necesario para consumir la API (también en builds release) -->
+    <uses-permission android:name="android.permission.INTERNET" />
     <application
-        android:label="app_dashboard_as"
+        android:label="EDP Dashboard"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher"
         android:usesCleartextTraffic="true">
